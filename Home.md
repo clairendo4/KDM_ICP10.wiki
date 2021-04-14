@@ -88,5 +88,15 @@ No challenges were faced in this ICP
 
 **WHAT I LEARNED IN THIS ICP**
 In this ICP, I learned hands on training with sentiment analysis using reviews from a clothing store, i could see how some hyper parameters affect how your model will be trained an the accuracy. I understood how important it is to balance the sample size between positive,neutral and negative tweets from our data set
+
+***
+
 **video link**
+
+***
+
 https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=09482e30-c83e-44a3-9cd9-ad0a003704c0
+***
+
+**SCREENSHOT OF GITHUB REPOSITORY**
+![](https://github.com/clairendo4/KDM_ICP10/blob/main/SCREENSHOTS/GITHUB.png)
